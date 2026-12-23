@@ -51,11 +51,43 @@ html{scroll-padding-top:70px}.brand{font-size:21px}
 @media(max-width:540px){.hero .wrap .actions,.contact .actions{width:100%;display:grid;grid-template-columns:1fr}.hero .button.secondary{border:none;background:none;min-height:44px;padding:6px;color:#cfdfec}.hero .actions{gap:0}.hero-license{margin-top:8px}.hero-license a{flex-basis:100%;justify-content:center}.section h2{font-size:clamp(36px,11vw,53px)}.research .button{width:100%}}
 @media(max-height:480px) and (max-width:900px){.hero #surface{height:190px}.hero .wrap h1{font-size:52px}}
 @media(prefers-reduced-motion:reduce){.service[open] p{animation:none}}
-.button{justify-content:center;text-align:center}</style></head><body>
-<header><nav aria-label="Main navigation"><a class="brand" href="#top">Devam Bhagwat</a><button id="menu" aria-expanded="false" aria-controls="links">Menu +</button><div class="links" id="links"><a href="#about">About</a><a href="#approach">Advisory</a><a href="#research">Research Lab</a><a href="#credentials">Credentials</a><a class="button" href="#contact">Connect</a></div><button type="button" class="motion-toggle" id="pause">Pause animation</button></nav><div class="progress" aria-hidden="true"></div></header>
+.button{justify-content:center;text-align:center}
+#calculator{background:#0c141e;border-bottom:1px solid var(--line)}
+#calculator h2{font-size:clamp(39px,5vw,74px)}
+.plan{display:grid;grid-template-columns:minmax(0, .8fr) minmax(0,1.2fr);gap:5vw;margin-top:38px}
+.plan label{display:block;color:#dbe5ee;font-size:15px;margin-bottom:18px}
+.plan input,.plan select,.plan button{font:inherit;font-size:16px;color:var(--text);background:#101e2b;border:1px solid #435365;border-radius:9px;min-height:47px;padding:10px 12px;width:100%;margin-top:6px}
+.plan select,.plan button{cursor:pointer}.plan button:hover{border-color:var(--gold)}
+.plan .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.plan input:invalid{border-color:#ee967d}
+.projection{min-width:0;background:linear-gradient(135deg,#1b2c3b,#0e1823);border:1px solid #3b4b5c;border-radius:18px;padding:clamp(17px,3vw,38px);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#payment{font:normal clamp(33px,4vw,62px)/1.2 Georgia,serif;color:var(--gold);letter-spacing:-.05em;display:block;margin:10px 0}
+#curve{position:static;width:100%;height:190px;margin:14px 0}
+.plan dl{margin:0}.plan dl div{display:flex;justify-content:space-between;gap:10px;border-top:1px solid #ffffff20;padding:10px 0;font-size:14px}.plan dd{margin:0;text-align:right}
+#calculator .fine{font-size:14px;margin:20px 0 0;max-width:940px}#paymentAlt{font-size:15px;color:#c7d6e5}
+#calcError{color:#ffc2a5}.plan [hidden]{display:none}
+@media(max-width:960px){.plan{grid-template-columns:100%;gap:24px}.plan .pair>*{min-width:0}.plan input{min-width:0}.plan select{max-width:100%}}
+</style></head><body>
+<header><nav aria-label="Main navigation"><a class="brand" href="#top">Devam Bhagwat</a><button id="menu" aria-expanded="false" aria-controls="links">Menu +</button><div class="links" id="links"><a href="#about">About</a><a href="#approach">Advisory</a><a href="#calculator">Calculator</a><a href="#research">Research Lab</a><a href="#credentials">Credentials</a><a class="button" href="#contact">Connect</a></div><button type="button" class="motion-toggle" id="pause">Pause animation</button></nav><div class="progress" aria-hidden="true"></div></header>
 <main id="top"><section class="hero"><div class="wrap"><div class="eyebrow">Financial advisory · Singapore</div><h1>Devam <span>Bhagwat</span></h1><canvas id="surface" aria-hidden="true"></canvas><p class="subtitle">Executive Financial Consultant</p><p class="description">finexis advisory Pte Ltd</p><div class="actions"><a class="button" href="#contact">Start a conversation ↓</a><a class="button secondary" href="#approach">Explore my approach</a></div><div class="hero-license"><span class="dot"></span> Representative no. BDM300703740 <a href="https://eservices.mas.gov.sg/rr" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Verify on MAS register ↗</a></div></div></section>
 <section class="section" id="about"><div class="wrap intro"><div class="reveal"><div class="eyebrow">About Devam</div><h2>Wealth is personal.</h2><p class="lead">What would you like your money to make possible? That’s where our first conversation begins.</p><p>My experience spans wealth advisory, corporate finance, technology and investment research. Together, we’ll look at how your investments, protection and retirement plans fit around your life.</p><canvas class="art flow" data-scene="flow" aria-hidden="true"></canvas></div><aside class="credential reveal" id="credentials"><div class="eyebrow">Professional credentials</div><h3>Executive Financial Consultant</h3><p>finexis advisory Pte Ltd</p><div class="small">Representative number</div><div class="rep">BDM300703740</div><p class="small">Search the register for BHAGWAT DEVAM MILAN</p><a href="https://eservices.mas.gov.sg/rr" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Verify representative status with MAS ↗</a><br><a href="https://eservices.mas.gov.sg/fid/institution/detail/1371-FINEXIS-ADVISORY-PTE-LTD" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">View firm's licensed financial adviser status ↗</a><br><a href="https://sgnamecard.com.sg/finexis-advisory/c/UFlkvCCy5wKQ" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">View professional namecard ↗</a><p class="small" style="margin-top:16px">MAS listing does not imply endorsement. Verify current appointment and permitted activities before engaging.</p></aside></div></section>
 <section class="section services" id="approach"><div class="wrap"><div class="reveal"><div class="eyebrow">Holistic advisory</div><h2>What matters to you?</h2><p>Choose a topic to see how we can approach it together.</p><canvas class="art orbit" data-scene="orbit" aria-hidden="true"></canvas></div><div class="cards"><details name="topics" class="service reveal" open><summary>Wealth &amp; Investment Planning</summary><p>Understand your objectives, investment horizon and tolerance for risk before considering a suitable strategy for wealth accumulation.</p></details><details name="topics" class="service reveal" ><summary>Protection &amp; Risk Management</summary><p>Consider the financial consequences of unexpected events and how protection planning can support your family and your priorities.</p></details><details name="topics" class="service reveal" ><summary>Retirement &amp; Financial Independence</summary><p>Connect today's financial decisions with the income, flexibility and lifestyle you envision for the future.</p></details><details name="topics" class="service reveal" ><summary>Legacy &amp; Life Planning</summary><p>Consider your longer-term priorities across generations, major life events and the people who matter most.</p></details></div></div></section>
+<section class="section" id="calculator"><div class="wrap">
+<div class="eyebrow">Investment calculator · SGD</div><h2>What will it take to reach your goal?</h2>
+<p>Choose a future balance or the investment gains you want to earn. Compare two ways to fund the same goal.</p>
+<div class="plan"><div id="assumptions">
+<label>My target is<select id="goalType"><option value="balance">Total portfolio value</option><option value="gain">Investment gains only</option></select></label>
+<label>Target amount (S$)<input id="goal" type="number" inputmode="decimal" min="1" max="1000000000" step="any" required value="1000000"></label>
+<label>Already invested (S$)<input id="initial" type="number" inputmode="decimal" min="0" max="1000000000" step="any" required value="25000"></label>
+<div class="pair"><label>Years to invest<input id="years" type="number" inputmode="numeric" required min="1" max="60" value="20"></label><label>Annual return (%)<input id="rate" type="number" inputmode="decimal" required min="-20" max="30" step="any" value="5"></label></div>
+<label>Contribution frequency<select id="frequency"><option value="12">Monthly</option><option value="1">Yearly</option></select></label>
+<button type="button" id="resetPlan">Reset example</button></div>
+<div class="projection"><div role="status" id="calcError" hidden></div><div id="forecast">
+<div aria-live="polite"><div class="eyebrow" id="paymentLabel"></div><output id="payment"></output><div id="paymentAlt"></div></div>
+<canvas id="curve" aria-label="Projected portfolio value in gold and cumulative deposits in blue" role="img"></canvas>
+<dl><div><dt style="color:#a9d7ff">Total deposits incl. starting balance</dt><dd id="paid"></dd></div><div><dt>Projected gain or loss</dt><dd id="earned"></dd></div><div style="color:var(--gold)"><dt>Final portfolio value</dt><dd id="ending"></dd></div></dl>
+<p id="stress" class="fine"></p></div></div></div>
+<p class="fine">Illustrative figures in future Singapore dollars. Enter an effective annual return after fees and taxes. The model assumes steady compounding and equal deposits at the end of each period. Monthly deposits use the equivalent monthly rate. Inflation is excluded. Actual returns fluctuate and losses are possible.</p>
+</div></section>
 <section class="section" id="research"><div class="wrap research"><div class="reveal"><div class="eyebrow">Research &amp; technology</div><h2>Financial Research Lab</h2><p>Explore a research prototype designed to transform financial statements, earnings commentary, macroeconomic developments and industry research into structured analysis, with ETF peer benchmarking and portfolio analytics.</p><div class="actions"><a class="button" href="https://d3v0p.github.io/financial-research-lab/" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Open research lab ↗</a><a class="button secondary" href="https://github.com/d3v0P/financial-research-lab" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">View source code ↗</a></div><p class="small" style="margin-top:18px">The research lab is an educational demonstration, not a recommendation, official finexis tool or personalised financial advice. Information and model results should be independently verified.</p></div><div class="terminal reveal"><div class="terminal-head">FINANCIAL RESEARCH LAB / WORKFLOW</div><canvas class="art signals" data-scene="signals" aria-hidden="true"></canvas><div class="pipe"><div>Financial statements</div><div>Earnings &amp; macro signals</div><div>Financial metrics &amp; risk drivers</div><div>ETF peer benchmarking</div><div>Structured research brief</div></div><small>Illustrative animation · simulated signals</small></div></div></section>
 <section class="section education" id="education"><div class="wrap"><div class="eyebrow">Academic foundation</div><canvas class="art path" data-scene="path" aria-hidden="true"></canvas><div class="education-grid"><div class="edu reveal"><h3>Singapore Management University</h3><p>MBA · Lee Kong Chian School of Business<br>Programme commencement: January 2027</p></div><div class="edu reveal"><h3>RMIT University</h3><p>Bachelor of Business · Economics &amp; Finance</p></div><div class="edu reveal"><h3>Singapore Institute of Management</h3><p>Diploma in Management Studies</p></div></div></div></section>
 <section class="section contact" id="contact"><canvas class="art horizon" data-scene="horizon" aria-hidden="true"></canvas><div class="wrap reveal"><div class="eyebrow">Let's connect</div><h2>Let’s talk.</h2><p>Tell me what you’re planning for.</p><div class="actions"><a class="button" href="https://sgnamecard.com.sg/finexis-advisory/c/UFlkvCCy5wKQ" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">View digital namecard ↗</a><a class="button secondary" href="mailto:devam.bhagwat@finexis.com.sg">Email Devam</a><a class="button secondary" href="https://www.linkedin.com/in/devambhagwat/" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">LinkedIn ↗</a></div><p class="small" style="margin-top:28px">finexis advisory Pte Ltd · 20 Collyer Quay, #01-02, Singapore 049319</p></div></section></main>
@@ -184,5 +216,47 @@ menu.onclick=()=>openMenu(menu.getAttribute('aria-expanded')!=='true');
 document.addEventListener('click',e=>{if(e.target!==menu)openMenu(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){openMenu(false);menu.focus()}});
 setPaused(paused)
+})();
+</script><script>
+(()=>{
+const get=id=>document.getElementById(id),fields=[...get('assumptions').querySelectorAll('input,select')];
+const fmt=n=>'S$'+n.toLocaleString('en-SG',{minimumFractionDigits:2,maximumFractionDigits:2});
+const set=(id,v)=>get(id).textContent=v;
+function calculate(){
+ const err=get('calcError'),panel=get('forecast');
+ function fail(msg){err.hidden=false;err.textContent=msg;panel.hidden=true}
+ for(const field of fields)if(!field.validity.valid)return fail(field.parentElement.firstChild.textContent+' — enter a value from '+field.min+' to '+Number(field.max).toLocaleString('en-SG')+(field.id==='years'?' in whole years.':'.'));
+ const [type,target,start,years,rate,freq]=fields.map((f,i)=>i?Number(f.value):f.value),gain=type==='gain';
+ if(gain&&rate<=0)return fail('A positive gain requires a positive assumed return.');
+ function solve(m,r=rate){
+ const n=years*m,k=Math.log1p(r/100)/m,inc=Math.expm1(n*k),factor=k===0?n:inc/Math.expm1(k);
+ const gap=target-start*(gain?inc:1+inc);
+ if(gap<=0)return 0;
+ if(gain&&n===1)return Infinity;
+ return Math.ceil(gap/(gain?factor-n:factor)*100)/100
+ }
+ const pay=solve(freq),other=solve(freq===12?1:12);
+ if(!Number.isFinite(pay))return fail('A single year-end deposit has no time to grow. Choose monthly deposits or a longer horizon.');
+ if(pay>1e12)return fail('This goal exceeds the calculator’s range. Try a longer horizon or a smaller target.');
+ panel.hidden=false;err.hidden=true;
+ const monthly=freq===12,k=Math.log1p(rate/100)/freq;
+ let balance=start,points=[[start,start]];
+ for(let i=1;i<=years*freq;i++){balance+=balance*Math.expm1(k)+pay;if(i%freq===0)points.push([balance,start+i*pay])}
+ const total=start+pay*years*freq;
+ set('paymentLabel',monthly?'Monthly contribution':'Yearly contribution');set('payment',fmt(pay));
+ set('paymentAlt',!pay?'Your starting balance alone meets this goal under these assumptions.':Number.isFinite(other)?'Or '+fmt(other)+(monthly?' each year':' each month'):'A single year-end deposit would have no time to earn gains.');
+ set('paid',fmt(total));set('earned',fmt(balance-total));set('ending',fmt(balance));
+ const low=rate-2,lower=solve(freq,low);
+ set('stress',!Number.isFinite(lower)&&low>0?'At the lower return, one year-end deposit cannot generate the required gains.':gain&&low<=0?'At '+low+'%, positive gains would be out of reach.':'At '+Number(low.toFixed(4))+'% annual return, the same goal would require '+fmt(lower)+(monthly?' per month.':' per year.'));
+ const c=get('curve'),g=c.getContext('2d'),w=c.clientWidth,h=190,d=Math.min(2,devicePixelRatio||1);
+ c.width=w*d;c.height=h*d;g.scale(d,d);
+ const max=Math.max(...points.flat(),1);
+ g.font='12px sans-serif';g.fillStyle='#bdcad8';g.fillText('Today',4,185);g.textAlign='right';g.fillText('Year '+years,w-4,185);
+ for(let j=0;j<=4;j++){g.fillStyle='#ffffff18';g.fillRect(4,8+38*j,w-8,1)}
+ for(const j of [1,0]){g.beginPath();g.strokeStyle=j?'#a9d7ff':'#e5c495';g.lineWidth=2;g.setLineDash(j?[5,4]:[]);points.forEach((p,i)=>g.lineTo(4+(w-8)*i/years,160-152*p[j]/max));g.stroke()}
+}
+fields.forEach(f=>f.addEventListener('input',calculate));
+get('resetPlan').onclick=()=>{fields.forEach(f=>f.value=f.tagName==='SELECT'?f.options[0].value:f.defaultValue);calculate()};
+addEventListener('resize',calculate);calculate();
 })();
 </script></body></html>
