@@ -1,260 +1,117 @@
 <!DOCTYPE html>
 <html class="no-js" lang="en">
-
 <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Devam's Resume</title>
-	<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-	<link rel="icon" href="favicon.ico" type="image/x-icon">
+    <meta name="description" content="Devam Bhagwat — finance professional in Singapore. Financial modelling, investment research, fintech and data analytics.">
+    <title>Devam Bhagwat | Finance & Investment Research</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
     <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900" rel="stylesheet">
     <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/styles.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        :root { --navy:#102c45; --ink:#253c4c; --accent:#1c756d; }
+        body { color:var(--ink); }
+        #lead-overlay { background:rgba(11,38,58,.88); }
+        #lead-content { width:90%; max-width:1080px; }
+        #lead-content h1 { font-size:clamp(3rem,7vw,6.2rem); letter-spacing:-.035em; line-height:1.05; text-transform:none; }
+        #lead-content h2 { color:#b8e1db; font-size:clamp(1.35rem,2.8vw,2.4rem); font-weight:400; line-height:1.45; margin-top:18px; }
+        .lead-location { color:#d5e4eb; font-size:1.1em; margin:16px 0 28px; }
+        .lead-actions { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; }
+        .lead-actions a { margin:0; }
+        header a, footer a, #projects a, #contact-info a { color:var(--accent); }
+        .heading { color:var(--navy); }
+        #about p, #experience p, .education-block p, .project-info p, .optional-section-block li { color:#445865; line-height:1.7; }
+        .project.no-image { max-width:840px; text-align:left; padding:28px 30px; }
+        .project.no-image .project-info { text-align:left; }
+        .project-info a { display:inline-block; margin-right:16px; font-weight:700; }
+        .project-info h3 { color:var(--navy); font-weight:700; }
+        .contact-links { display:flex; justify-content:center; gap:20px; flex-wrap:wrap; }
+        #contact-info { padding:55px 20px; text-align:center; }
+        #contact-info a { font-weight:700; }
+        .template-credit { text-align:center; font-size:12px; color:#607180; margin-top:12px; }
+        @media(max-width:600px) { #lead-content h1 { font-size:3rem; } .project.no-image { padding:20px; } }
+        @media print { header,#mobile-menu-open,#lead-down,.lead-actions,footer { display:none !important; } #lead { height:auto; min-height:0; padding:20px; background:none; } #lead-overlay { display:none; } #lead-content { position:static; transform:none; width:auto; } #lead-content h1,#lead-content h2,.lead-location { color:#102c45; } }
+    </style>
 </head>
-
 <body>
-    <div id="mobile-menu-open" class="shadow-large">
-        <i class="fa fa-bars" aria-hidden="true"></i>
-    </div>
-    <!-- End #mobile-menu-toggle -->
+    <div id="mobile-menu-open" class="shadow-large"><i class="fa fa-bars" aria-hidden="true"></i></div>
     <header>
-        <div id="mobile-menu-close">
-            <span>Close</span> <i class="fa fa-times" aria-hidden="true"></i>
-        </div>
+        <div id="mobile-menu-close"><span>Close</span> <i class="fa fa-times" aria-hidden="true"></i></div>
         <ul id="menu" class="shadow">
-            <li>
-                <a href="#about">About</a>
-            </li>
-            <li>
-                <a href="#experience">Experience</a>
-            </li>
-            <li>
-                <a href="#education">Education</a>
-            </li>
-            <li>
-                <a href="#projects">Certificates</a>
-            </li>
-            <li>
-                <a href="#skills">Skills</a>
-            </li>
-            <li>
-                <a href="#cd">Contact Me</a>
-            </li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#credentials">Credentials</a></li>
+            <li><a href="#contact-info">Contact</a></li>
         </ul>
     </header>
-    <!-- End header -->
-
     <div id="lead">
         <div id="lead-content">
-            <h2>Hi! My name is</h2>
             <h1>Devam Bhagwat</h1>
-            <br>
-            <a href="./assets/Devam_Bhagwat_Resume.pdf" class="btn-rounded-white">Download Resume</a>
-        </div>
-        <!-- End #lead-content -->
-
-        <div id="lead-overlay"></div>
-
-        <div id="lead-down">
-            <span>
-                <i class="fa fa-chevron-down" aria-hidden="true"></i>
-            </span>
-        </div>
-        <!-- End #lead-down -->
-    </div>
-    <!-- End #lead -->
-
-    <div id="about">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-4">
-                    <h2 class="heading">About Me</h2>
-                </div>
-                <div class="col-md-8">
-                    <p>
-                        Creative and commercially confident individual with a strong financial acumen committed to make a difference through 
-			accurate business planning and marketing strategies. In the past few years, I have been working towards building up my 
-			repertoire in order to become a socially competent professional. In the field of economics, I see a purposeful and versatile 
-	                vocation, yet what I love about is its fusion with finance that provides an invaluable insight to the world's economy. 
-			I am currently exploring the world of economic consulting and corporate finance as I aspire to be goal-oriented and 
-			collaborative member of any organization that I am part of.
-			    
-			   
-                    </p>
-                </div>
+            <h2>Finance &amp; Investment Research<br>Incoming MBA, Singapore Management University</h2>
+            <p class="lead-location">Singapore &nbsp;·&nbsp; Financial modelling &nbsp;·&nbsp; Data analytics</p>
+            <div class="lead-actions">
+                <a href="#projects" class="btn-rounded-white">Explore my projects</a>
+                <a href="https://www.linkedin.com/in/devambhagwat/" class="btn-rounded-white no-scroll" target="_blank" rel="noopener">LinkedIn <i class="fa fa-external-link" aria-hidden="true"></i></a>
             </div>
         </div>
+        <div id="lead-overlay"></div>
+        <div id="lead-down"><span><i class="fa fa-chevron-down" aria-label="Scroll down"></i></span></div>
     </div>
-    <!-- End #about -->
-
-    <div id="experience" class="background-alt">
+    <section id="about">
+        <div class="container"><div class="row">
+            <div class="col-md-4"><h2 class="heading">About me</h2></div>
+            <div class="col-md-8"><p>I am a Singapore-based finance professional with a background in economics, financial analysis, fintech and wealth advisory. My experience spans financial forecasting in a CEO’s office, financial-services data quality and controls, and client-focused financial planning. I am particularly interested in investment research, corporate finance and using technology to make financial decision-making more rigorous and efficient. I am preparing to commence my MBA at Singapore Management University in January 2027.</p></div>
+        </div></div>
+    </section>
+    <section id="experience" class="background-alt">
         <h2 class="heading">Experience</h2>
         <div id="experience-timeline">
-            <div data-date="Sep 2021 – Present">
-                <h3>Lade International Pte Ltd.</h3>
-                <h4>Director</h4>
-                <p>
-                    <li>Advised and consulted for foreign investors of business ventures in Singapore
-			regarding key macroeconomic and industrial opportunities and
-			risks, through comprehensive market research and simulation of outcomes,
-			informing penetration strategies for market expansion</li>
-                    <li>Built forecasting models for demand and profitability projections based on aggregate
-			consensus estimations, creating scalable data pipelines for client-serving enterprise
-			valuation solutions</li>
-                    <li>Prepared research and investor memos for clients, facilitating processes for investment
-			deals and ensuring robust portfolio management practices</li>
-                </p>
-            </div>
-
-            <div data-date="Apr 2019 – Feb 2021">
-                <h3>Infantry Training Institute, National Service</h3>
-                <h4>Finance & Supply Assistant</h4>
-                <p>
-                    <li>IPPT - Gold</li>
-                    <li>Performed analysis for budget allocation for resource optimisation across unit projects
-			and priorities</li>
-                    <li>Developed and operationalised an electronic procurement system for B2G purchases by 
-			the Army for supplies, employment and services</li>
-                    <li>Oversaw and performed internal audits for quality assurance ahead of external audits</li>
-                </p>
-            </div>
-
-            <div data-date="June 2018">
-                <h3>Tata Fertilizers Pte. Ltd.</h3>
-                <h4>Financial Analyst - Intern</h4>
-                <p>
-                    <li>Conducted DuPont Analysis, financial ratio calculation and other due diligence for
-			company valuations across several asset classes to make allocation and riskmanagement recommendations for long/short investment strategies</li>
-                    <li>Conducted post-deal analytics to evaluate working capital performance, and assisted
-			with active fund management processes including regulatory compliance and reporting</li>
-                </p>
-            </div>
-
-            <div data-date="Feb 2021 – Jun 2021">
-                <h3>Parkway Shenton Ltd.</h3>
-                <h4>Swab Assistant</h4>
-                <p>
-                    <li>Conducted swab testing at land immigration checkpoints</li>
-                    <li>Collaborated with healthcare care team to enforce border control measures within time-sensitive period</li>
-                </p>
-            </div>
-
-            <div data-date="2016 – 2017">
-                <h3>Pop Studio Academy</h3>
-                <h4>Music Production Instructor</h4>
-                <p>
-                    <li>Designed and taught beginner/advanced music production lessons weekly</li>
-                    <li>Produced packs of organic sounds samples using unique ideas</li>
-                </p>
-            </div>
+            <div data-date="2026"><h3>finexis advisory</h3><h4>Executive Financial Consultant</h4><p>Product training and professional development across financial planning and wealth solutions.</p></div>
+            <div data-date="2025–2026"><h3>Manulife Financial Advisers</h3><h4>Financial Consultant</h4><p>Advised clients on wealth planning aligned with financial objectives and risk tolerance, supported cross-border investment discussions and maintained ongoing client relationships.</p></div>
+            <div data-date="Dec 2024 – Feb 2025"><h3>utu Pte. Ltd.</h3><h4>Finance Associate · CEO’s Office</h4><p>Developed financial forecasting and investment analyses for fintech initiatives, including cost of goods sold, payback periods, NPV, IRR and sensitivity scenarios. Supported senior stakeholder materials and strategic planning.</p></div>
+            <div data-date="Dec 2023 – Dec 2024"><h3>Tata Consultancy Services</h3><h4>Assistant Systems Engineer · Global Production Assurance</h4><p>Monitored AML/KYC scorecards and data quality, investigated operational exceptions, and supported reporting and financial-services technology workflows using SQL, Unix and MicroStrategy.</p></div>
+            <div data-date="Apr 2019 – Feb 2021"><h3>Singapore Armed Forces</h3><h4>Finance &amp; Supply Assistant · Infantry Training Institute</h4><p>Supported budget allocation, resource optimisation, procurement workflows and internal audit preparation.</p></div>
+            <div data-date="Jul 2018"><h3>Tata Chemicals · Fertiliser Division</h3><h4>Financial Analyst Intern</h4><p>Conducted company valuation, DuPont and financial ratio analysis, and working capital reviews.</p></div>
         </div>
-    </div>
-    <!-- End #experience -->
-
-    <div id="education">
+    </section>
+    <section id="education">
         <h2 class="heading">Education</h2>
-        <!-- End .education-block -->
-         <div class="education-block">
-            <h3>Royal Melbourne Institute of Technology University</h3>
-            <span class="education-date">Jul 2021 – Dec 2022</span>
-            <h4>Bachelor of Business in Economics & Finance</h4>
-            <ul>
-                <li>
-                    Relevant coursework – Econometrics, Forecasting and Quantitative Analysis, Risk Management, Equity
-                    Investments & Portfolio Management, Corporate Finance, Managerial & Business Economics, Law of
-                    Investments and Financial Markets 
-                </li>
-                <li>
-                    Student Representative – manage all aspects of student rep
-                </li>
-                <li>
-                    Investment Club – assist various clubs in the university for discretionary money management services
-                </li>
-            </ul>
-        </div>
-        <!-- End .education-block -->
-       
-            <div class="education-block">
-                <h3>Singapore Institute of Management</h3>
-                <span class="education-date">Jan 2017 – Jun 2018</span>
-                <h4>Diploma in Management Studies</h4>
-                <p>
-                    <ul>
-                    <li>Relevant Coursework - Business Finance, Business Law, Business Statistics, Financial Accounting,
-                        Information Systems for Business, Macroeconomics, Managerial Accounting, Managing Human Resources,
-                        Managing People & Organisations, Microeconomics, Operations Management, Principles of Marketing 
-                    </li>
-                    <li>SIM Indian Society - organise social events for international students</li>
-                    </ul>
-                </p>
-            </div>
-    </div>
-    <!-- End #education -->
-
-    <div class="optional-section background-alt" id = "projects">
-        <h2 class="heading">Certificates</h2>
-        <div class="optional-section-block">
-            <li><a href="https://corporatefinanceinstitute.com/certifications/business-intelligence-data-analyst-bida/">Corporate Finance Institute - Business Intelligence & Data Analyst (BIDA)</a></li>
-            <li><a href="https://www.accaglobal.com/in/en.html">ACCA - Currently Pursuing</a></li>
-            <li><a href="https://online.hbs.edu/courses/business-analytics/?subject=Business+Essentials">Harvard Business School,Online - Business Analytics (currently pursuing)</a></li>
-    </div>
-
-   
-
-    <div id="skills">
-        <h2 class="heading">Skills</h2>
-        <ul>
-            <li>Microsoft Office (Advanced Excel/Word)</li>
-            <li>Refinitiv Eikon</li>
-            <li>SQL</li>
-            <li>Python</li>
-            <li>Power BI</li>
-            <li>Git</li>
-	    <li>R Studio</li> 
-         </ul>
-    </div>
-    <!-- End #skills -->
-
-    <div class="optional-section background-alt" id = "cd">
-        <h2 class="heading">Contact Me</h2>
-
-        <div class="optional-section-block">
-            <br>
-            <h4>Email Address: devambhagwat@gmail.com</h4>
-            <h4>Phone Number: +65 8432-8725</h4>
-
-        </div>
-    </div>
-
-    <footer>
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-5 copyright">
-                    <p>
-                        Copyright &copy; <span id="current-year">2022</span> DEVAM BHAGWAT
-                    </p>
-                </div>
-                <div class="col-sm-2 top">
-                    <span id="to-top">
-                        <i class="fa fa-chevron-up" aria-hidden="true"></i>
-                    </span>
-                </div>
-                <div class="col-sm-5 social">
-                    <ul>
-                       <li>
-                            <a href="https://www.linkedin.com/in/devambhagwat/" target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </footer>
-    <!-- End footer -->
-
+        <div class="education-block"><h3>Singapore Management University</h3><span class="education-date">Starting Jan 2027</span><h4>Master of Business Administration (MBA)</h4><p>Lee Kong Chian School of Business · Incoming candidate</p></div>
+        <div class="education-block"><h3>RMIT University</h3><span class="education-date">2021 – 2023</span><h4>Bachelor of Business · Economics &amp; Finance</h4><p>Econometrics, corporate finance, equity investments, portfolio management, risk management and quantitative analysis.</p></div>
+        <div class="education-block"><h3>Singapore Institute of Management</h3><span class="education-date">2017 – 2018</span><h4>Diploma in Management Studies</h4><p>Financial accounting, business statistics, business finance, microeconomics and macroeconomics.</p></div>
+    </section>
+    <section id="projects" class="background-alt">
+        <h2 class="heading">Selected work</h2>
+        <div class="container"><div class="row">
+            <article class="project no-image shadow-large"><div class="project-info">
+                <h3>Financial Research Lab</h3>
+                <p>AI-assisted Python prototype for converting financial statements, earnings transcripts, macroeconomic commentary and industry reports into evidence-linked investment research briefs. Includes financial metrics, ETF peer benchmarking, synthetic datasets, reproducible outputs and ten automated tests.</p>
+                <a href="https://github.com/d3v0P/financial-research-lab" target="_blank" rel="noopener">View source code <i class="fa fa-github" aria-hidden="true"></i></a>
+                <a href="https://github.com/d3v0P/financial-research-lab/blob/main/research_brief.md" target="_blank" rel="noopener">Read sample research brief</a>
+            </div></article>
+        </div></div>
+    </section>
+    <section id="skills"><h2 class="heading">Skills</h2><ul>
+        <li>Financial modelling</li><li>Valuation</li><li>Investment research</li><li>Financial statement analysis</li><li>Portfolio analytics</li><li>Advanced Excel</li><li>Python</li><li>SQL</li><li>Power BI</li><li>Tableau</li><li>Refinitiv Eikon</li><li>Git</li><li>R</li><li>Business analytics</li>
+    </ul></section>
+    <section id="credentials" class="optional-section background-alt"><h2 class="heading">Professional development</h2>
+        <div class="optional-section-block"><ul>
+            <li>Business Intelligence &amp; Data Analyst (BIDA) · Corporate Finance Institute</li>
+            <li>Business Analytics · Harvard Business School Online</li>
+            <li>Lean Six Sigma Green Belt</li>
+            <li>SAP S/4HANA Financial Accounting</li>
+            <li>GMAC Business Fundamentals</li>
+            <li>CMFAS licensing examinations</li>
+        </ul></div>
+    </section>
+    <section id="contact-info"><h2 class="heading">Connect</h2><p>For professional opportunities and research collaborations, connect with me on LinkedIn or explore my work on GitHub.</p><div class="contact-links"><a href="https://www.linkedin.com/in/devambhagwat/" target="_blank" rel="noopener"><i class="fa fa-linkedin" aria-hidden="true"></i> LinkedIn</a><a href="https://github.com/d3v0P" target="_blank" rel="noopener"><i class="fa fa-github" aria-hidden="true"></i> GitHub</a></div></section>
+    <footer><div class="container"><div class="row"><div class="col-sm-5 copyright"><p>© <span id="current-year">2026</span> Devam Bhagwat</p></div><div class="col-sm-2 top"><span id="to-top"><i class="fa fa-chevron-up" aria-label="Back to top"></i></span></div><div class="col-sm-5 social"><ul><li><a href="https://github.com/d3v0P" aria-label="GitHub"><i class="fa fa-github" aria-hidden="true"></i></a></li><li><a href="https://www.linkedin.com/in/devambhagwat/" aria-label="LinkedIn"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li></ul></div></div><p class="template-credit">Adapted from <a href="https://github.com/RyanFitzgerald/devportfolio">Dev Portfolio by Ryan Fitzgerald</a> (MIT).</p></div></footer>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
     <script src="js/scripts.min.js"></script>
 </body>
-
 </html>
