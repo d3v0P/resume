@@ -74,9 +74,26 @@ html{scroll-padding-top:70px}.brand{font-size:21px}
 .key{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;margin-top:20px;color:#e5c495}.key span:before{content:'';display:inline-block;vertical-align:middle;width:15px;border-top:2px solid;margin-right:6px}.key span:nth-child(2){color:#a9d7ff}.key span:nth-child(2):before{border-top-style:dashed}.key span:last-child{color:#80dfc5}
 .delay{background:#080e1570;border-radius:12px;padding:16px;margin-top:16px}.delay label,.delay #difference{margin:0;color:#eff5fa}.delay strong{color:#80dfc5}.delay small{display:block;line-height:1.5;color:#aebdcc;margin-top:10px}
 #wait{padding:0;margin:0;accent-color:#80dfc5;cursor:pointer}#csv{margin-top:22px;border-color:#e5c495;color:#e5c495}#csv:hover{background:#e5c495;color:#081420}
-</style></head><body>
-<header><nav aria-label="Main navigation"><a class="brand" href="#top">Devam Bhagwat</a><button id="menu" aria-expanded="false" aria-controls="links">Menu +</button><div class="links" id="links"><a href="#about">About</a><a href="#approach">Advisory</a><a href="#calculator">Calculator</a><a href="#research">Research Lab</a><a href="#credentials">Credentials</a><a class="button" href="#contact">Connect</a></div><button type="button" class="motion-toggle" id="pause">Pause animation</button></nav><div class="progress" aria-hidden="true"></div></header>
-<main id="top"><section class="hero"><div class="wrap"><div class="eyebrow">Financial advisory · Singapore</div><h1>Devam <span>Bhagwat</span></h1><canvas id="surface" aria-hidden="true"></canvas><p class="subtitle">Executive Financial Consultant</p><p class="description">finexis advisory Pte Ltd</p><div class="actions"><a class="button" href="#contact">Start a conversation ↓</a><a class="button secondary" href="#approach">Explore my approach</a></div><div class="hero-license"><span class="dot"></span> Representative no. BDM300703740 <a href="https://eservices.mas.gov.sg/rr" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Verify on MAS register ↗</a></div></div></section>
+
+#sky{position:fixed;pointer-events:none;z-index:0;opacity:.67}main,.footer{position:relative}.hero{background:radial-gradient(ellipse at 73% 49%,#18334c88,transparent 53%)}.brand{display:flex;align-items:center;gap:12px}.monogram{font:italic 18px Georgia;letter-spacing:-4px;border:1px solid #bca47577;color:#efd5a7;border-radius:50%;width:39px;height:39px;display:grid;place-items:center;padding-right:4px}
+.links a[aria-current]{color:var(--gold);text-decoration:underline;text-underline-offset:8px}.links a.button[aria-current]{color:#080e15;text-decoration:none}
+#about{background:linear-gradient(120deg,#172733aa,#080e1577);border-block:1px solid #c4dfff22}
+#calculator{background:#0c141edd}.credential,.terminal,.projection{border-radius:20px;box-shadow:0 28px 85px #0003}
+#research .terminal{background:linear-gradient(145deg,#19344b,#0b131cef)}
+#research .pipe div{border:0;border-radius:0;border-bottom:1px solid #ffffff1c;background:transparent}
+#research .pipe div.active{background:linear-gradient(90deg,#eac99a25,transparent);color:#ffe7bd;box-shadow:inset 2px 0 var(--gold)}
+#contact h2{font-style:italic;color:var(--gold)}#agenda{margin:28px auto;max-width:710px;background:#0b141ff2;border:1px solid #455869;border-radius:22px;padding:clamp(16px,3vw,36px)}
+#choices{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}#choices button,.addTopic{background:transparent;cursor:pointer;border-radius:28px;font:inherit;font-size:14px;padding:10px 16px;min-height:45px;color:#e4ecf7;border:1px solid #526574}
+#choices button[aria-pressed=true]{background:#e8cd9f;color:#132333;border-color:transparent}
+#questions{text-align:left;margin:22px 0}#questions div{padding:13px 0;border-top:1px solid #ffffff24;color:#d7e4f2}
+#agenda p{margin:16px 0 0}.addTopic{color:#12212d;border-color:#9c9386;margin:0 0 24px}.addTopic:hover{background:#fff9}
+#approach .service[open] p{margin-bottom:0}
+@media(min-width:961px){#calculator .plan{align-items:start}#assumptions{position:sticky;top:90px}#calculator{overflow:visible}}
+@media(max-width:900px){.hero{background:radial-gradient(ellipse at 50% 44%,#19365199,transparent 52%)}.monogram{display:none}#choices{display:grid;grid-template-columns:1fr 1fr}#choices button{padding:8px 5px;font-size:13px}}
+@media(min-width:901px) and (max-width:1100px){.links{gap:13px}.monogram{display:none}}
+</style></head><body><canvas id="sky" aria-hidden="true"></canvas>
+<header><nav aria-label="Main navigation"><a class="brand" href="#top"><span class="monogram" aria-hidden="true">DB</span> Devam Bhagwat</a><button id="menu" aria-expanded="false" aria-controls="links">Menu +</button><div class="links" id="links"><a href="#about">About</a><a href="#approach">Advisory</a><a href="#calculator">Calculator</a><a href="#research">Research Lab</a><a href="#credentials">Credentials</a><a class="button" href="#contact">Connect</a></div><button type="button" class="motion-toggle" id="pause">Pause animation</button></nav><div class="progress" aria-hidden="true"></div></header>
+<main id="top"><section class="hero"><div class="wrap"><div class="eyebrow">Financial advisory · Singapore</div><h1>Devam <span>Bhagwat</span></h1><canvas id="surface" aria-hidden="true"></canvas><p class="subtitle">Executive Financial Consultant</p><p class="description">finexis advisory Pte Ltd</p><div class="actions"><a class="button" href="#contact">Start a conversation ↓</a><a class="button secondary" href="#calculator">Try the calculator</a></div><div class="hero-license"><span class="dot"></span> Representative no. BDM300703740 <a href="https://eservices.mas.gov.sg/rr" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Verify on MAS register ↗</a></div></div></section>
 <section class="section" id="about"><div class="wrap intro"><div class="reveal"><div class="eyebrow">About Devam</div><h2>Wealth is personal.</h2><p class="lead">What would you like your money to make possible? That’s where our first conversation begins.</p><p>My experience spans wealth advisory, corporate finance, technology and investment research. Together, we’ll look at how your investments, protection and retirement plans fit around your life.</p><canvas class="art flow" data-scene="flow" aria-hidden="true"></canvas></div><aside class="credential reveal" id="credentials"><div class="eyebrow">Professional credentials</div><h3>Executive Financial Consultant</h3><p>finexis advisory Pte Ltd</p><div class="small">Representative number</div><div class="rep">BDM300703740</div><p class="small">Search the register for BHAGWAT DEVAM MILAN</p><a href="https://eservices.mas.gov.sg/rr" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Verify representative status with MAS ↗</a><br><a href="https://eservices.mas.gov.sg/fid/institution/detail/1371-FINEXIS-ADVISORY-PTE-LTD" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">View firm's licensed financial adviser status ↗</a><br><a href="https://sgnamecard.com.sg/finexis-advisory/c/UFlkvCCy5wKQ" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">View professional namecard ↗</a><p class="small" style="margin-top:16px">MAS listing does not imply endorsement. Verify current appointment and permitted activities before engaging.</p></aside></div></section>
 <section class="section services" id="approach"><div class="wrap"><div class="reveal"><div class="eyebrow">Holistic advisory</div><h2>What matters to you?</h2><p>Choose a topic to see how we can approach it together.</p><canvas class="art orbit" data-scene="orbit" aria-hidden="true"></canvas></div><div class="cards"><details name="topics" class="service reveal" open><summary>Wealth &amp; Investment Planning</summary><p>Understand your objectives, investment horizon and tolerance for risk before considering a suitable strategy for wealth accumulation.</p></details><details name="topics" class="service reveal" ><summary>Protection &amp; Risk Management</summary><p>Consider the financial consequences of unexpected events and how protection planning can support your family and your priorities.</p></details><details name="topics" class="service reveal" ><summary>Retirement &amp; Financial Independence</summary><p>Connect today's financial decisions with the income, flexibility and lifestyle you envision for the future.</p></details><details name="topics" class="service reveal" ><summary>Legacy &amp; Life Planning</summary><p>Consider your longer-term priorities across generations, major life events and the people who matter most.</p></details></div></div></section>
 <section class="section" id="calculator"><div class="wrap">
@@ -99,8 +116,9 @@ html{scroll-padding-top:70px}.brand{font-size:21px}
 </div></section>
 <section class="section" id="research"><div class="wrap research"><div class="reveal"><div class="eyebrow">Research &amp; technology</div><h2>Financial Research Lab</h2><p>Explore a research prototype designed to transform financial statements, earnings commentary, macroeconomic developments and industry research into structured analysis, with ETF peer benchmarking and portfolio analytics.</p><div class="actions"><a class="button" href="https://d3v0p.github.io/financial-research-lab/" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Open research lab ↗</a><a class="button secondary" href="https://github.com/d3v0P/financial-research-lab" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">View source code ↗</a></div><p class="small" style="margin-top:18px">The research lab is an educational demonstration, not a recommendation, official finexis tool or personalised financial advice. Information and model results should be independently verified.</p></div><div class="terminal reveal"><div class="terminal-head">FINANCIAL RESEARCH LAB / WORKFLOW</div><canvas class="art signals" data-scene="signals" aria-hidden="true"></canvas><div class="pipe"><div>Financial statements</div><div>Earnings &amp; macro signals</div><div>Financial metrics &amp; risk drivers</div><div>ETF peer benchmarking</div><div>Structured research brief</div></div><small>Illustrative animation · simulated signals</small></div></div></section>
 <section class="section education" id="education"><div class="wrap"><div class="eyebrow">Academic foundation</div><canvas class="art path" data-scene="path" aria-hidden="true"></canvas><div class="education-grid"><div class="edu reveal"><h3>Singapore Management University</h3><p>MBA · Lee Kong Chian School of Business<br>Programme commencement: January 2027</p></div><div class="edu reveal"><h3>RMIT University</h3><p>Bachelor of Business · Economics &amp; Finance</p></div><div class="edu reveal"><h3>Singapore Institute of Management</h3><p>Diploma in Management Studies</p></div></div></div></section>
-<section class="section contact" id="contact"><canvas class="art horizon" data-scene="horizon" aria-hidden="true"></canvas><div class="wrap reveal"><div class="eyebrow">Let's connect</div><h2>Let’s talk.</h2><p>Tell me what you’re planning for.</p><div class="actions"><a class="button" href="https://sgnamecard.com.sg/finexis-advisory/c/UFlkvCCy5wKQ" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">View digital namecard ↗</a><a class="button secondary" href="mailto:devam.bhagwat@finexis.com.sg">Email Devam</a><a class="button secondary" href="https://www.linkedin.com/in/devambhagwat/" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">LinkedIn ↗</a></div><p class="small" style="margin-top:28px">finexis advisory Pte Ltd · 20 Collyer Quay, #01-02, Singapore 049319</p></div></section></main>
-<footer class="footer"><div class="wrap"><p>© Devam Bhagwat Personal demonstration website; not an official website of finexis advisory Pte Ltd. Content is for general information only. No performance or outcomes are guaranteed. </p><a href="#top">Back to top ↑</a><a href="https://github.com/RyanFitzgerald/devportfolio" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Original portfolio template (MIT)</a></div></footer>
+<section class="section contact" id="contact"><canvas class="art horizon" data-scene="horizon" aria-hidden="true"></canvas><div class="wrap reveal"><div class="eyebrow">Let's connect</div><h2>Let’s talk.</h2><p>Choose what you’d like to discuss. I’ll use your questions to guide our first conversation.</p>
+<div id="agenda"><div id="choices" role="group" aria-label="Choose discussion topics"></div><div id="questions" aria-live="polite"></div><a id="draft" class="button" href="mailto:devam.bhagwat@finexis.com.sg">Prepare email ↗</a><p class="small">Review the draft in your email app before sending. Calculator inputs stay on this page.</p></div><div class="actions"><a class="button" href="https://sgnamecard.com.sg/finexis-advisory/c/UFlkvCCy5wKQ" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">View digital namecard ↗</a><a class="button secondary" href="mailto:devam.bhagwat@finexis.com.sg">Email directly</a><a class="button secondary" href="https://www.linkedin.com/in/devambhagwat/" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">LinkedIn ↗</a></div><p class="small" style="margin-top:28px">finexis advisory Pte Ltd · 20 Collyer Quay, #01-02, Singapore 049319</p></div></section></main>
+<footer class="footer"><div class="wrap"><p>© Devam Bhagwat · Personal demonstration website; not an official website of finexis advisory Pte Ltd. Content is for general information only. No performance or outcomes are guaranteed. </p><a href="#top">Back to top ↑</a><a href="https://github.com/RyanFitzgerald/devportfolio" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Original portfolio template (MIT)</a></div></footer>
 <script>
 (()=>{const $=s=>document.querySelector(s),reduced=matchMedia('(prefers-reduced-motion: reduce)'),canvas=$('#surface'),ctx=canvas.getContext('2d');let paused=reduced.matches,x=0,y=0,last=0,raf=0,scroll=scrollY;const nodes=[...document.querySelectorAll('.pipe div')];const progress=()=>{$('.progress').style.width=100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%';scroll=scrollY};addEventListener('scroll',progress,{passive:true});progress();if('IntersectionObserver'in window&&!reduced.matches){let o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');o.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll('.reveal').forEach(e=>{e.classList.add('ready');o.observe(e)})}$('.hero').addEventListener('pointermove',e=>{let r=e.currentTarget.getBoundingClientRect();x=e.clientX/r.width-.5;y=(e.clientY-r.top)/r.height-.5},{passive:true});
 // Project a rotating ribbon of fine, interwoven strands.
@@ -114,27 +132,42 @@ function draw(ms){
  const travel=paused?0:Math.min(1,Math.max(0,scroll/(h+100)));
  const t=ms*.00025+travel*3.4,depth=h;
  const cx=mobile?w*.5:w*.743,cy=mobile?h*.5:h*.49;
- const scale=mobile?Math.min(w,depth)*.306:Math.min(w*.48,h*.86)*.323;
- ctx.translate(cx,cy);ctx.scale(1+travel*.16,1+travel*.16);ctx.rotate(travel*1.7-.32+px*.24+Math.sin(t*.49)*.13);
- ctx.globalCompositeOperation='lighter';
- const count=mobile?50:84,N=mobile?144:210;
- for(let i=0;i<count;i++){
-  const v=i/count*Math.PI*2,light=.5+.5*Math.cos(v*3+t);
-  ctx.beginPath();
-  for(let j=0;j<=N;j++){
-   const u=j/N*2*Math.PI,a=3*u+t*.48,b=v+u*2+t*.42;
-   const r=1+.31*Math.cos(a)+.23*Math.cos(b);
-   const X=r*Math.cos(2*u),Y=r*Math.sin(2*u),Z=.55*Math.sin(a)+.23*Math.sin(b);
-   const tilt=.72+py*.36+.15*Math.sin(t*.8+scroll*.002);
-   const xx=X*scale,yy=(Y*Math.cos(tilt)-Z*Math.sin(tilt))*scale;
-   if(j===0)ctx.moveTo(xx,yy);else ctx.lineTo(xx,yy);
-  }
-  ctx.strokeStyle=i%7===0?'rgba(110,178,225,.20)':'rgba(244,186,110,'+(.075+.29*light)+')';
-  ctx.lineWidth=i%9===0?1.3:.72;ctx.stroke();
+ const radius=Math.min(mobile?w:h, mobile?h:w*.48)*.35;
+ ctx.translate(cx,cy);ctx.rotate(-.38+travel*.9+px*.18);
+ const tau=Math.PI*2,spin=t*.68+travel*2.4,tilt=.35+py*.35+.18*Math.sin(t*.53);
+ const grad=ctx.createRadialGradient(0,0,0,0,0,radius*1.4);
+ grad.addColorStop(0,'#19466b66');grad.addColorStop(.7,'#468ec42a');grad.addColorStop(1,'#102a4400');
+ ctx.fillStyle=grad;ctx.fillRect(-radius*1.5,-radius*1.5,radius*3,radius*3);
+ const n=mobile?66:98,m=mobile?106:158;
+ for(let i=1;i<n;i++){
+ const lat=Math.PI*(i/n-.5),cl=Math.cos(lat),sl=Math.sin(lat);
+ for(let j=0;j<m*cl;j++){
+ const u=tau*j/Math.ceil(m*cl)+spin+.28*Math.sin(4*lat+t);
+ const depth=cl*Math.sin(u),wave=Math.sin(5*u+lat*7-t*2)*.045+.04*Math.sin(8*lat+u*2+t);
+ const r=radius*(1+wave+travel*.2);
+ const X=r*cl*Math.cos(u),Y=r*(sl*Math.cos(tilt)-depth*Math.sin(tilt)),z=sl*Math.sin(tilt)+depth*Math.cos(tilt);
+ const size=(mobile?1.45:1.8)*(.78+.45*z);
+ ctx.globalAlpha=.12+.8*Math.pow((1+z)/2,1.6);
+ ctx.fillStyle=wave>0?'#ffda96':'#9fdcff';ctx.fillRect(X,Y,size,size)
+ }}
+ ctx.globalAlpha=1;
+ for(let i=0;i<5;i++){
+ ctx.save();ctx.rotate(.16*i-.28+Math.sin(t*.7+i)*.09);
+ const A=radius*(1.18+i*.061),B=radius*(.24+i*.04),u=t*(.6+i*.13)+i*2.3;
+ ctx.beginPath();ctx.ellipse(0,0,A,B,0,0,tau);ctx.strokeStyle=i%2?'#ffdc9466':'#abdbff50';ctx.lineWidth=.8;ctx.stroke();
+ ctx.shadowColor='#f6d497';ctx.shadowBlur=12;ctx.fillStyle='#fff0ce';ctx.beginPath();ctx.arc(A*Math.cos(u),B*Math.sin(u),2.4,0,tau);ctx.fill();ctx.restore()
  }
- ctx.globalCompositeOperation='source-over';
 }
-
+const sky=$('#sky'),bg=sky.getContext('2d');
+function starfield(ms){
+ const W=innerWidth,H=innerHeight;
+ if(sky.width!==W||sky.height!==H){sky.width=W;sky.height=H}
+ bg.clearRect(0,0,W,H);
+ for(let i=1;i<145;i++){
+ const X=(i*.618034%1)*W+Math.cos(ms*.00022+i)*13,Y=((i*.73205%1)*H-ms*.004-scroll*(.05+i%6*.023))%H;
+ bg.fillStyle=i%5?'#9cc9e9':'#ffe3a4';bg.globalAlpha=.32+.26*Math.sin(i+ms*.001);bg.fillRect(X,Y<0?Y+H:Y,i%5?1:2,i%5?1:2)
+ }
+}
 const scenes=Array.from(document.querySelectorAll('.art'),c=>[c,c.getContext('2d')]);
 const topics=Array.from(document.querySelectorAll('.service'));
 let mode=0,clock=0;
@@ -193,7 +226,7 @@ function paint(c,g,t,progress){
  g.restore();
 }
 const layers=[...document.querySelectorAll('.intro>.reveal,.services .wrap>.reveal,.research>.reveal,.edu,.contact .wrap')];
-function render(all=false){
+function render(all=false){starfield(clock);
  for(const [i,el] of layers.entries()){
  const r=el.parentElement.getBoundingClientRect();
  const p=paused?.5:Math.max(0,Math.min(1,(innerHeight-r.top)/(innerHeight+r.height)));
@@ -212,7 +245,7 @@ function tick(ms){
 const btn=$('#pause');
 function setPaused(v){
  paused=v;document.body.classList.toggle('still',v);
- btn.textContent=v?'▶':'Ⅱ';btn.title=v?'Resume animation':'Pause animation';btn.setAttribute('aria-label',btn.title);btn.setAttribute('aria-pressed',String(v));
+ btn.textContent=v?'▶︎':'Ⅱ';btn.title=v?'Resume animation':'Pause animation';btn.setAttribute('aria-label',btn.title);btn.setAttribute('aria-pressed',String(v));
  cancelAnimationFrame(raf);last=0;render(true);if(!v&&!document.hidden)raf=requestAnimationFrame(tick)
 }
 topics.forEach((el,i)=>el.addEventListener('toggle',()=>{if(el.open){mode=i;if(paused)render(true)}}));
@@ -310,5 +343,30 @@ let previous='balance',saved={budget:'1000',balance:'1000000',gain:'250000'};
 fields.forEach(f=>f.addEventListener('input',()=>{selected=null;if(f.id==='goalType'){saved[previous]=get('goal').value;previous=f.value;get('goal').value=saved[previous]}calculate()}));
 get('resetPlan').onclick=()=>{wait.max=20;wait.value=3;fields.forEach(f=>f.value=f.tagName==='SELECT'?f.options[0].value:f.defaultValue);selected=null;previous='balance';saved={budget:'1000',balance:'1000000',gain:'250000'};calculate()};
 addEventListener('resize',calculate);calculate();
+})();
+</script><script>
+(()=>{
+ const entries=[['Investing','How can I balance growth with the level of risk I’m comfortable taking?'],['Protection','What gaps could leave my family financially exposed?'],['Retirement','How much income might I need once I stop working?'],['Legacy','How can I plan for the people I want to support?']];
+ const choices=document.querySelector('#choices'),questions=document.querySelector('#questions'),draft=document.querySelector('#draft'),selected=new Set();
+ function refresh(){
+ questions.replaceChildren();
+ const lines=[];
+ entries.forEach(([topic,q],i)=>{
+ const on=selected.has(i);choices.children[i].setAttribute('aria-pressed',on);choices.children[i].textContent=(on?'✓ ':'+ ')+topic;
+ if(on){const el=document.createElement('div');el.textContent=q;questions.append(el);lines.push(q)}
+ });
+ if(!lines.length)questions.textContent='Select one or more topics to build your meeting agenda.';
+ draft.textContent=lines.length?'Prepare email with agenda ↗':'Prepare introductory email ↗';
+ draft.href='mailto:devam.bhagwat@finexis.com.sg?subject='+encodeURIComponent('Financial planning conversation')+'&body='+encodeURIComponent('Hi Devam,\n\nI’d like to arrange a conversation about financial planning.'+(lines.length?'\n\nMy questions are\n'+lines.join('\n'):'')+'\n\nWhen would you be available?')
+ }
+ entries.forEach(([topic],i)=>{
+ const btn=document.createElement('button');choices.append(btn);btn.onclick=()=>{if(selected.has(i))selected.delete(i);else selected.add(i);refresh()};
+ const link=document.createElement('button');link.className='addTopic';link.textContent='Discuss '+topic.toLowerCase()+' ↓';document.querySelectorAll('.service')[i].append(link);
+ link.onclick=()=>{selected.add(i);refresh();btn.focus({preventScroll:true});choices.scrollIntoView({block:'center'})}
+ });refresh();
+ const nav=[...document.querySelectorAll('#links a')];
+ const update=()=>{let active;for(const a of nav){const r=document.querySelector(a.hash).getBoundingClientRect();if(r.top<innerHeight*.4&&r.bottom>innerHeight*.4)active=a}
+ nav.forEach(a=>{if(active===a)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})};
+ addEventListener('scroll',update,{passive:true});update()
 })();
 </script></body></html>
