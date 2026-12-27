@@ -70,6 +70,10 @@ html{scroll-padding-top:70px}.brand{font-size:21px}
 #curve{touch-action:pan-y;cursor:crosshair;margin-bottom:0}#inspect{font-size:14px;margin:0}#scrub{padding:0;margin:0;accent-color:#e5c495;cursor:pointer}
 #cases{margin-top:24px;font-size:14px}#cases div{display:flex;justify-content:space-between;gap:10px;padding:8px;margin-top:6px;background:linear-gradient(90deg,var(--ink) var(--size),transparent var(--size));border-radius:5px}
 #cases span{text-align:right}.plan{align-items:start}.plan dd{max-width:58%}
+
+.key{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;margin-top:20px;color:#e5c495}.key span:before{content:'';display:inline-block;vertical-align:middle;width:15px;border-top:2px solid;margin-right:6px}.key span:nth-child(2){color:#a9d7ff}.key span:nth-child(2):before{border-top-style:dashed}.key span:last-child{color:#80dfc5}
+.delay{background:#080e1570;border-radius:12px;padding:16px;margin-top:16px}.delay label,.delay #difference{margin:0;color:#eff5fa}.delay strong{color:#80dfc5}.delay small{display:block;line-height:1.5;color:#aebdcc;margin-top:10px}
+#wait{padding:0;margin:0;accent-color:#80dfc5;cursor:pointer}#csv{margin-top:22px;border-color:#e5c495;color:#e5c495}#csv:hover{background:#e5c495;color:#081420}
 </style></head><body>
 <header><nav aria-label="Main navigation"><a class="brand" href="#top">Devam Bhagwat</a><button id="menu" aria-expanded="false" aria-controls="links">Menu +</button><div class="links" id="links"><a href="#about">About</a><a href="#approach">Advisory</a><a href="#calculator">Calculator</a><a href="#research">Research Lab</a><a href="#credentials">Credentials</a><a class="button" href="#contact">Connect</a></div><button type="button" class="motion-toggle" id="pause">Pause animation</button></nav><div class="progress" aria-hidden="true"></div></header>
 <main id="top"><section class="hero"><div class="wrap"><div class="eyebrow">Financial advisory · Singapore</div><h1>Devam <span>Bhagwat</span></h1><canvas id="surface" aria-hidden="true"></canvas><p class="subtitle">Executive Financial Consultant</p><p class="description">finexis advisory Pte Ltd</p><div class="actions"><a class="button" href="#contact">Start a conversation ↓</a><a class="button secondary" href="#approach">Explore my approach</a></div><div class="hero-license"><span class="dot"></span> Representative no. BDM300703740 <a href="https://eservices.mas.gov.sg/rr" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Verify on MAS register ↗</a></div></div></section>
@@ -84,13 +88,14 @@ html{scroll-padding-top:70px}.brand{font-size:21px}
 <label>Already invested (S$)<input id="initial" type="number" inputmode="decimal" min="0" max="1000000000" step="any" required value="25000"></label>
 <div class="pair"><label>Years to invest<input id="years" type="number" inputmode="numeric" required min="1" max="60" value="20"></label><label>Annual return (%)<input id="rate" type="number" inputmode="decimal" required min="-20" max="30" step="any" value="5"></label></div>
 <label>Contribution frequency<select id="frequency"><option value="12">Monthly</option><option value="1">Yearly</option></select></label>
-<button type="button" id="resetPlan">Reset example</button></div>
+<label>Annual inflation (%)<input id="infl" type="number" min="0" max="25" step="any" inputmode="decimal" value="2" required></label><button type="button" id="resetPlan">Reset example</button></div>
 <div class="projection"><div role="status" id="calcError" hidden></div><div id="forecast">
 <div aria-live="polite"><div class="eyebrow" id="paymentLabel"></div><output id="payment"></output><div id="paymentAlt"></div></div>
-<canvas id="curve" aria-label="Projected portfolio value in gold and cumulative deposits in blue" role="img"></canvas><label id="inspect"><span id="yearLabel"></span><input type="range" min="0" max="20" value="20" aria-label="Inspect year" id="scrub"></label>
-<dl><div><dt style="color:#a9d7ff">Total deposits incl. starting balance</dt><dd id="paid"></dd></div><div><dt>Projected gain or loss</dt><dd id="earned"></dd></div><div style="color:var(--gold)"><dt>Portfolio value</dt><dd id="ending"></dd></div></dl>
-<div id="cases"></div><p id="stress" class="fine"></p></div></div></div>
-<p class="fine">Illustrative figures in future Singapore dollars. Enter an effective annual return after fees and taxes. The model assumes steady compounding and equal deposits at the end of each period. Monthly deposits use the equivalent monthly rate. Inflation is excluded. Actual returns fluctuate and losses are possible.</p>
+<div class="key"><span>Portfolio</span><span>Deposits</span><span>Delayed start</span></div><canvas id="curve" aria-label="Projected portfolio value in gold and cumulative deposits in blue, delayed portfolio in green" role="img"></canvas><label id="inspect"><span id="yearLabel"></span><input type="range" min="0" max="20" value="20" aria-label="Inspect year" id="scrub"></label>
+<dl><div><dt style="color:#a9d7ff">Total deposits incl. starting balance</dt><dd id="paid"></dd></div><div><dt>Projected gain or loss</dt><dd id="earned"></dd></div><div style="color:var(--gold)"><dt>Portfolio value</dt><dd id="ending"></dd></div><div><dt>In today’s dollars</dt><dd id="real"></dd></div><div><dt>Delayed portfolio</dt><dd id="later"></dd></div></dl>
+<div class="delay"><label for="wait">Delay new deposits by <strong id="duration"></strong></label><input id="wait" type="range" min="0" max="20" value="3"><p id="difference" aria-live="polite"></p><small>Your starting balance stays invested. Deposits resume at the same amount after the delay. The end date stays fixed.</small></div>
+<div id="cases"></div><p id="stress" class="fine"></p><button id="csv" type="button">Download annual projection (CSV) ↓</button></div></div></div>
+<p class="fine">Illustrative figures in future Singapore dollars. Enter an effective annual return after fees and taxes. The model assumes steady compounding and equal deposits at the end of each period. Monthly deposits use the equivalent monthly rate. The target is in future dollars. Only figures marked “today’s dollars” adjust for inflation. The 2% default is an example. Actual returns fluctuate and losses are possible.</p>
 </div></section>
 <section class="section" id="research"><div class="wrap research"><div class="reveal"><div class="eyebrow">Research &amp; technology</div><h2>Financial Research Lab</h2><p>Explore a research prototype designed to transform financial statements, earnings commentary, macroeconomic developments and industry research into structured analysis, with ETF peer benchmarking and portfolio analytics.</p><div class="actions"><a class="button" href="https://d3v0p.github.io/financial-research-lab/" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Open research lab ↗</a><a class="button secondary" href="https://github.com/d3v0P/financial-research-lab" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">View source code ↗</a></div><p class="small" style="margin-top:18px">The research lab is an educational demonstration, not a recommendation, official finexis tool or personalised financial advice. Information and model results should be independently verified.</p></div><div class="terminal reveal"><div class="terminal-head">FINANCIAL RESEARCH LAB / WORKFLOW</div><canvas class="art signals" data-scene="signals" aria-hidden="true"></canvas><div class="pipe"><div>Financial statements</div><div>Earnings &amp; macro signals</div><div>Financial metrics &amp; risk drivers</div><div>ETF peer benchmarking</div><div>Structured research brief</div></div><small>Illustrative animation · simulated signals</small></div></div></section>
 <section class="section education" id="education"><div class="wrap"><div class="eyebrow">Academic foundation</div><canvas class="art path" data-scene="path" aria-hidden="true"></canvas><div class="education-grid"><div class="edu reveal"><h3>Singapore Management University</h3><p>MBA · Lee Kong Chian School of Business<br>Programme commencement: January 2027</p></div><div class="edu reveal"><h3>RMIT University</h3><p>Bachelor of Business · Economics &amp; Finance</p></div><div class="edu reveal"><h3>Singapore Institute of Management</h3><p>Diploma in Management Studies</p></div></div></div></section>
@@ -226,7 +231,14 @@ setPaused(paused)
 const get=id=>document.getElementById(id),fields=[...get('assumptions').querySelectorAll('input,select')];
 const fmt=n=>'S$'+n.toLocaleString('en-SG',{minimumFractionDigits:2,maximumFractionDigits:2});
 const set=(id,v)=>get(id).textContent=v;
-let selected=null;
+let selected=null,exportRows=[];
+const wait=get('wait');
+wait.oninput=calculate;
+get('csv').onclick=()=>{
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([exportRows.map(row=>row.join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));
+ a.download='investment-projection-SGD.csv';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+};
 function calculate(){
  const budget=get('goalType').value==='budget',monthlyInput=get('frequency').value==='12';
  get('goal').parentElement.firstChild.nodeValue=budget?(monthlyInput?'Monthly':'Yearly')+' deposit (S$)':'Target amount (S$)';
@@ -251,6 +263,18 @@ function calculate(){
  let balance=start,points=[[start,start]];
  for(let i=1;i<=years*freq;i++){balance+=balance*Math.expm1(k)+pay;if(i%freq===0)points.push([balance,start+i*pay])}
  const total=start+pay*years*freq;
+ wait.max=years;
+ const delay=Number(wait.value),infl=Number(get('infl').value),today=(v,i)=>v/(1+infl/100)**i;
+ set('duration',delay+(delay===1?' year':' years'));
+ let delayed=start;
+ points[0].push(start);
+ for(let i=1;i<=years*freq;i++){
+ delayed+=delayed*Math.expm1(k)+(i>delay*freq?pay:0);
+ if(i%freq===0)points[i/freq].push(delayed);
+ }
+ const missed=delay*freq*pay;
+ set('difference',delay&&pay?'Year '+years+' ends '+fmt(Math.abs(balance-delayed))+' lower. Skipped deposits total '+fmt(missed)+'.':'Both plans finish with the same balance.');
+ exportRows=[['Year','Deposits SGD','Portfolio SGD','Gain or loss SGD','Portfolio in today’s SGD','Delayed deposits SGD','Delayed portfolio SGD','Annual return %','Inflation %','Delay years','Payments per year','Periodic deposit SGD'],...points.map(([v,c,l],i)=>[i,...[c,v,v-c,today(v,i),start+pay*freq*Math.max(0,i-delay),l].map(n=>n.toFixed(2)),rate,infl,delay,freq,pay])];
  set('paymentLabel',monthly?'Monthly contribution':'Yearly contribution');set('payment',fmt(pay));
  set('paymentAlt',!pay?'Your starting balance alone meets this goal under these assumptions.':Number.isFinite(other)?'Or '+fmt(other)+(monthly?' each year':' each month'):'A single year-end deposit would have no time to earn gains.');
  
@@ -258,7 +282,7 @@ function calculate(){
  const year=selected===null?years:Math.min(selected,years),[value,paid]=points[year];
  get('scrub').max=years;get('scrub').value=year;
  set('yearLabel',(year?'Year '+year:'Today')+' · '+fmt(value));
- set('paid',fmt(paid));set('earned',fmt(value-paid));set('ending',fmt(value));
+ set('paid',fmt(paid));set('earned',fmt(value-paid));set('ending',fmt(value));set('real',fmt(today(value,year)));set('later',fmt(points[year][2]));
  const cases=[rate-2,rate,rate+2].map(r=>{
  let v=start,step=Math.expm1(Math.log1p(r/100)/freq);
  for(let i=0;i<years*freq;i++)v+=v*step+pay;
@@ -274,7 +298,7 @@ function calculate(){
  const max=Math.max(...points.flat(),1);
  g.font='12px sans-serif';g.fillStyle='#bdcad8';g.fillText('Today',4,185);g.textAlign='right';g.fillText('Year '+years,w-4,185);
  for(let j=0;j<=4;j++){g.fillStyle='#ffffff18';g.fillRect(4,8+38*j,w-8,1)}
- for(const j of [1,0]){g.beginPath();g.strokeStyle=j?'#a9d7ff':'#e5c495';g.lineWidth=2;g.setLineDash(j?[5,4]:[]);points.forEach((p,i)=>g.lineTo(4+(w-8)*i/years,160-152*p[j]/max));g.stroke()}
+ for(const j of [1,2,0]){g.beginPath();g.strokeStyle=j===2?'#80dfc5':j?'#a9d7ff':'#e5c495';g.lineWidth=2;g.setLineDash(j===1?[5,4]:[]);points.forEach((p,i)=>g.lineTo(4+(w-8)*i/years,160-152*p[j]/max));g.stroke()}
  const x=4+(w-8)*year/years;g.setLineDash([]);g.fillStyle='#fff7';g.fillRect(x,6,1,155);
  g.beginPath();g.arc(x,160-152*value/max,4,0,Math.PI*2);g.fillStyle='#ffda9d';g.fill();
 }
@@ -284,7 +308,7 @@ function inspect(e){const rect=chart.getBoundingClientRect();selected=Math.round
 chart.onpointerdown=inspect;chart.onpointermove=e=>{if(e.buttons===1)inspect(e)};
 let previous='balance',saved={budget:'1000',balance:'1000000',gain:'250000'};
 fields.forEach(f=>f.addEventListener('input',()=>{selected=null;if(f.id==='goalType'){saved[previous]=get('goal').value;previous=f.value;get('goal').value=saved[previous]}calculate()}));
-get('resetPlan').onclick=()=>{fields.forEach(f=>f.value=f.tagName==='SELECT'?f.options[0].value:f.defaultValue);selected=null;previous='balance';saved={budget:'1000',balance:'1000000',gain:'250000'};calculate()};
+get('resetPlan').onclick=()=>{wait.max=20;wait.value=3;fields.forEach(f=>f.value=f.tagName==='SELECT'?f.options[0].value:f.defaultValue);selected=null;previous='balance';saved={budget:'1000',balance:'1000000',gain:'250000'};calculate()};
 addEventListener('resize',calculate);calculate();
 })();
 </script></body></html>
