@@ -233,13 +233,55 @@ body,button,input,select,textarea,#speed,#copy,#dock a,#review textarea,.termina
 @media(min-width:901px){#links a:not(.button){font-family:var(--body);font-weight:600}}
 @media(max-width:900px){.hero .wrap h1{font-size:clamp(44px,12.2vw,98px);line-height:1.1}.hero .wrap h1 span{padding-right:.06em}.brand{font-size:20px}}
 @media(max-width:370px){nav .brand{font-size:16px}#dock a{font-size:11px}}
+
+/* Locally served Unsplash photographs, in order of appearance.
+https://images.unsplash.com/photo-1525625293386-3f8f99389edd
+https://images.unsplash.com/photo-1506351421178-63b52a2d2562
+https://images.unsplash.com/photo-1486406146926-c627a92ad1ab */
+.vista{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-1;perspective:1100px;background:#092820;--edge:linear-gradient(transparent,#000 17%,#000 75%,transparent);-webkit-mask-image:var(--edge);mask-image:var(--edge)}
+.vista picture,.vista img,.vista:after{display:block;position:absolute;inset:0;width:100%;height:100%}
+.vista picture{transform:scale(1.15);transform-origin:center;opacity:.85}
+.vista img{object-fit:cover;object-position:50% 50%;filter:saturate(.64)}
+.vista:after{content:"";background:linear-gradient(90deg,#031912 1%,#061d18dc 32%,#08271e40 77%),linear-gradient(0deg,#031d16b0,transparent 56%,#0728206b)}
+.hero .vista{--edge:linear-gradient(#000 62%,transparent 100%)}
+.hero .vista img{object-position:50% 44%}
+.hero #surface{mix-blend-mode:screen}
+.hero .subtitle,.hero .description,.hero-license,.hero .eyebrow{text-shadow:0 2px 8px #021811}
+.crossing,#research{position:relative;isolation:isolate}
+.crossing{height:clamp(280px,34vw,540px);display:flex;align-items:end;padding:0 var(--pad) 55px;background:linear-gradient(transparent 45%,#f4f2e9 99%);overflow:hidden}
+.crossing .vista{--edge:linear-gradient(transparent,#000 30%,#000 73%,transparent)}
+.crossing .vista:after{background:linear-gradient(90deg,#051c16a6,transparent 70%),#063b3026}
+.crossing span{align-self:center;display:flex;align-items:center;gap:16px;text-shadow:0 2px 6px #000;font:600 11px var(--body);text-transform:uppercase;letter-spacing:.17em}
+.crossing span:before{content:"";width:44px;height:1px;background:currentColor}
+#approach{border:0}
+#calculator{background:linear-gradient(#f4f2e9,transparent clamp(45px,6vw,90px));padding-top:clamp(80px,10vw,130px)}
+#research .vista:after{background:linear-gradient(90deg,#041c17ef 5%,#051c17cf 46%,#03231e66)}
+#research .terminal{background:linear-gradient(135deg,#133f36f5,#061e1af2)}
+#research .wrap>div:first-child p{color:#e0eee8}
+#contact .vista{top:40%;--edge:linear-gradient(transparent,#000 70%,transparent)}
+#contact .vista:after{background:#05251ed9}
+#contact canvas.horizon{z-index:-1}
+@media(max-width:900px){
+.hero .vista{--edge:linear-gradient(#000 0%,#000 42%,transparent 74%)}
+.hero .vista:after{background:linear-gradient(#021913ee,#061d18a1 22%,#092e2533 49%,#041912e8 72%)}
+.hero .vista img{object-position:57% 50%}
+.hero .vista{bottom:10%}
+.crossing span{font-size:10px;letter-spacing:.12em;gap:10px}
+#research .vista{bottom:auto;height:75vh}
+#research .vista:after{background:#042019ce}
+}
+@media(prefers-reduced-motion:no-preference){
+body:not(.still) .section .reveal.ready{transition:opacity .8s ease,transform .95s cubic-bezier(.2,.75,.2,1),clip-path 1s ease}
+body:not(.still) .section .reveal.ready:not(.visible):not(:focus-within){clip-path:inset(0 0 10% 0 round 24px)}
+body:not(.still) .section .reveal.visible{clip-path:inset(-100px)}
+}
 </style></head><body><a class="skip" href="#top">Skip to content</a><a class="skip" href="#calculator">Skip to calculator</a><canvas id="sky" aria-hidden="true"></canvas>
 <header><nav aria-label="Main navigation"><a class="brand" href="#top"><span class="monogram" aria-hidden="true">DB</span> Devam Bhagwat</a><button id="menu" aria-expanded="false" aria-controls="links">Menu +</button><div class="links" id="links"><a href="#about">About</a><a href="#approach">Advisory</a><a href="#calculator">Calculator</a><a href="#research">Research Lab</a><a href="#credentials">Credentials</a><a href="#education">Education</a><a class="button" href="#contact">Connect</a></div><button type="button" class="motion-toggle" id="pause">Pause animation</button><button id="speed" aria-label="Animation speed">1×</button></nav><div class="progress" aria-hidden="true"></div></header>
 <div role="navigation" aria-label="Page sections" id="rail"></div>
 <div role="navigation" aria-label="Quick links" id="dock" hidden><a href="#top" aria-label="Back to top">↑</a><a href="#approach" id="chapter">Next ↓</a><a href="#calculator">Calculate</a><a href="#contact">Connect</a></div>
-<main id="top" tabindex="-1"><section class="hero"><div class="wrap"><div class="eyebrow">Financial advisory · Singapore <span id="local"></span></div><h1>Devam <span>Bhagwat</span></h1><canvas id="surface" aria-hidden="true"></canvas><p class="subtitle">Executive Financial Consultant</p><p class="description">finexis advisory Pte Ltd</p><div class="actions"><a class="button" href="#contact">Start a conversation ↓</a><a class="button secondary" href="#calculator">Try the calculator</a></div><div class="hero-license"><span class="dot"></span> Representative no. BDM300703740 <a href="https://eservices.mas.gov.sg/rr" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Verify on MAS register ↗</a></div></div></section>
+<main id="top" tabindex="-1"><section class="hero"><div class="vista bay" aria-hidden="true"><picture><source media="(max-width: 760px)" srcset="bay-sm.webp"><img src="bay.webp" alt="" decoding="async" fetchpriority="high"></picture></div><div class="wrap"><div class="eyebrow">Financial advisory · Singapore <span id="local"></span></div><h1>Devam <span>Bhagwat</span></h1><canvas id="surface" aria-hidden="true"></canvas><p class="subtitle">Executive Financial Consultant</p><p class="description">finexis advisory Pte Ltd</p><div class="actions"><a class="button" href="#contact">Start a conversation ↓</a><a class="button secondary" href="#calculator">Try the calculator</a></div><div class="hero-license"><span class="dot"></span> Representative no. BDM300703740 <a href="https://eservices.mas.gov.sg/rr" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Verify on MAS register ↗</a></div></div></section>
 <section class="section" id="about"><div class="wrap intro"><div class="reveal"><div class="eyebrow">About Devam</div><h2>Wealth is personal.</h2><p class="lead">What would you like your money to make possible? That’s where our first conversation begins.</p><p>My experience spans wealth advisory, corporate finance, technology and investment research. Together, we’ll look at how your investments, protection and retirement plans fit around your life.</p><canvas class="art flow" data-scene="flow" aria-hidden="true"></canvas></div><aside class="credential reveal" id="credentials"><div class="eyebrow">Professional credentials</div><h3>Executive Financial Consultant</h3><p>finexis advisory Pte Ltd</p><div class="small">Representative number</div><div class="rep">BDM300703740</div><button id="copy">Copy number</button><p class="small">Search the register for BHAGWAT DEVAM MILAN</p><a href="https://eservices.mas.gov.sg/rr" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Verify representative status with MAS ↗</a><br><a href="https://eservices.mas.gov.sg/fid/institution/detail/1371-FINEXIS-ADVISORY-PTE-LTD" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">View firm's licensed financial adviser status ↗</a><br><a href="https://sgnamecard.com.sg/finexis-advisory/c/UFlkvCCy5wKQ" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">View professional namecard ↗</a><p class="small" style="margin-top:16px">MAS listing does not imply endorsement. Verify current appointment and permitted activities before engaging.</p></aside></div></section>
-<section class="section services" id="approach"><div class="wrap"><div class="reveal"><div class="eyebrow">Holistic advisory</div><h2>What matters to you?</h2><p>Choose a topic to see how we can approach it together.</p><canvas class="art orbit" data-scene="orbit" aria-hidden="true"></canvas></div><div class="cards"><details name="topics" class="service reveal" open><summary>Wealth &amp; Investment Planning</summary><p>Understand your objectives, investment horizon and tolerance for risk before considering a suitable strategy for wealth accumulation.</p></details><details name="topics" class="service reveal" ><summary>Protection &amp; Risk Management</summary><p>Consider the financial consequences of unexpected events and how protection planning can support your family and your priorities.</p></details><details name="topics" class="service reveal" ><summary>Retirement &amp; Financial Independence</summary><p>Connect today's financial decisions with the income, flexibility and lifestyle you envision for the future.</p></details><details name="topics" class="service reveal" ><summary>Legacy &amp; Life Planning</summary><p>Consider your longer-term priorities across generations, major life events and the people who matter most.</p></details></div></div></section>
+<div class="crossing"><div class="vista gardens" aria-hidden="true"><picture><source media="(max-width: 760px)" srcset="gardens-sm.webp"><img src="gardens.webp" alt="" decoding="async" loading="lazy"></picture></div><span>Gardens by the Bay &nbsp; / &nbsp; Singapore</span></div><section class="section services" id="approach"><div class="wrap"><div class="reveal"><div class="eyebrow">Holistic advisory</div><h2>What matters to you?</h2><p>Choose a topic to see how we can approach it together.</p><canvas class="art orbit" data-scene="orbit" aria-hidden="true"></canvas></div><div class="cards"><details name="topics" class="service reveal" open><summary>Wealth &amp; Investment Planning</summary><p>Understand your objectives, investment horizon and tolerance for risk before considering a suitable strategy for wealth accumulation.</p></details><details name="topics" class="service reveal" ><summary>Protection &amp; Risk Management</summary><p>Consider the financial consequences of unexpected events and how protection planning can support your family and your priorities.</p></details><details name="topics" class="service reveal" ><summary>Retirement &amp; Financial Independence</summary><p>Connect today's financial decisions with the income, flexibility and lifestyle you envision for the future.</p></details><details name="topics" class="service reveal" ><summary>Legacy &amp; Life Planning</summary><p>Consider your longer-term priorities across generations, major life events and the people who matter most.</p></details></div></div></section>
 <section class="section" id="calculator"><div class="wrap">
 <div class="eyebrow">Investment calculator · SGD</div><h2>Plan your contributions</h2>
 <p>The 14% annual return is a hypothetical example. Actual returns can be lower or negative.</p>
@@ -259,7 +301,7 @@ body,button,input,select,textarea,#speed,#copy,#dock a,#review textarea,.termina
 <div id="cases"></div><p id="stress" class="fine"></p><button id="csv" type="button">Download annual projection (CSV) ↓</button></div></div></div>
 <p class="fine">Illustrative figures in future Singapore dollars. Enter an effective annual return after fees and taxes. The model assumes steady compounding and equal deposits at the end of each period. Monthly deposits use the equivalent monthly rate. The target is in future dollars. Only figures marked “today’s dollars” adjust for inflation. The 2% default is an example. Actual returns fluctuate and losses are possible.</p>
 </div></section>
-<section class="section" id="research"><div class="wrap research"><div class="reveal"><div class="eyebrow">Case study · Company research</div><h2>Financial Research Lab</h2>
+<section class="section" id="research"><div class="vista towers" aria-hidden="true"><picture><source media="(max-width: 760px)" srcset="towers-sm.webp"><img src="towers.webp" alt="" decoding="async" loading="lazy"></picture></div><div class="wrap research"><div class="reveal"><div class="eyebrow">Case study · Company research</div><h2>Financial Research Lab</h2>
 <h3>The problem</h3><p>Management pointed to higher sales. Did those sales translate into operating profit?</p>
 <h3>My method</h3><p>I compare two matching reporting periods, divide operating profit by revenue and check the change against management’s comments. I flag explanations that still need evidence.</p><div class="actions"><a class="button" href="https://d3v0p.github.io/financial-research-lab/" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Open research lab ↗</a><a class="button secondary" href="https://github.com/d3v0P/financial-research-lab" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">View source code ↗</a></div><p class="small" style="margin-top:18px">The research lab is an educational demonstration, not a recommendation, official finexis tool or personalised financial advice. Information and model results should be independently verified.</p></div><div class="terminal reveal"><div class="terminal-head">SAMPLE OUTPUT · FICTIONAL COMPANY</div><canvas class="art signals" data-scene="signals" aria-hidden="true"></canvas><small>Decorative signal animation</small>
 <table><caption>Illustrative data only · S$ millions</caption><thead><tr><th scope="col">Metric</th><th scope="col">Year 1</th><th scope="col">Year 2</th></tr></thead><tbody>
@@ -267,7 +309,7 @@ body,button,input,select,textarea,#speed,#copy,#dock a,#review textarea,.termina
 <p><strong>Finding</strong> · Revenue rose 12%, yet operating profit fell S$1 million. Margin narrowed by 2.5 percentage points.</p>
 <p><strong>Limits</strong> · These invented figures cannot explain the decline. I’d check changes in input costs and product mix before drawing a conclusion.</p></div></div></section>
 <section class="section education" id="education"><div class="wrap"><h2 class="eyebrow" style="font:14px system-ui;letter-spacing:.14em">Academic foundation</h2><canvas class="art path" data-scene="path" aria-hidden="true"></canvas><div class="education-grid"><div class="edu reveal"><h3>Singapore Management University</h3><p>MBA · Lee Kong Chian School of Business<br>Programme commencement: January 2027</p></div><div class="edu reveal"><h3>RMIT University</h3><p>Bachelor of Business · Economics &amp; Finance</p></div><div class="edu reveal"><h3>Singapore Institute of Management</h3><p>Diploma in Management Studies</p></div></div></div></section>
-<section class="section contact" id="contact"><canvas class="art horizon" data-scene="horizon" aria-hidden="true"></canvas><div class="wrap reveal"><div class="eyebrow">Let's connect</div><h2>Let’s talk.</h2><p>Choose what you’d like to discuss. I’ll use your questions to guide our first conversation.</p>
+<section class="section contact" id="contact"><div class="vista bay" aria-hidden="true"><picture><source media="(max-width: 760px)" srcset="bay-sm.webp"><img src="bay.webp" alt="" decoding="async" loading="lazy"></picture></div><canvas class="art horizon" data-scene="horizon" aria-hidden="true"></canvas><div class="wrap reveal"><div class="eyebrow">Let's connect</div><h2>Let’s talk.</h2><p>Choose what you’d like to discuss. I’ll use your questions to guide our first conversation.</p>
 <div id="agenda"><div id="choices" role="group" aria-label="Choose discussion topics"></div><div id="questions" aria-live="polite"></div><a id="draft" class="button" href="mailto:devam.bhagwat@finexis.com.sg">Prepare email ↗</a><p class="small">Review the draft in your email app before sending. This contact form leaves out calculator inputs.</p></div><div class="actions"><a class="button" href="https://sgnamecard.com.sg/finexis-advisory/c/UFlkvCCy5wKQ" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">View digital namecard ↗</a><a class="button secondary" href="mailto:devam.bhagwat@finexis.com.sg">Email directly</a><a class="button secondary" href="https://www.linkedin.com/in/devambhagwat/" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">LinkedIn ↗</a></div><p class="small" style="margin-top:28px">finexis advisory Pte Ltd · 20 Collyer Quay, #01-02, Singapore 049319</p></div></section></main>
 <footer class="footer"><div class="wrap"><p>© Devam Bhagwat · Personal demonstration website; not an official website of finexis advisory Pte Ltd. Content is for general information only. No performance or outcomes are guaranteed. </p><a href="#top">Back to top ↑</a><a href="https://github.com/RyanFitzgerald/devportfolio" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Original portfolio template (MIT)</a></div></footer>
 <script>
@@ -415,9 +457,26 @@ function paint(c,g,t,progress){
 }
 const layers=[...document.querySelectorAll('.intro>.reveal,.services .wrap>.reveal,.research>.reveal,.edu,.contact .wrap')];
 const chapters=[...document.querySelectorAll('main>section')];
+const photos=[...document.querySelectorAll('.vista')].map(el=>({el,pic:el.querySelector('picture')}));
+function movePhotos(){
+ const small=innerWidth<=900,amp=small?.55:1;
+ for(const [i,{el,pic}] of photos.entries()){
+ const rect=el.getBoundingClientRect();
+ if(paused){pic.style.cssText='';continue}
+ if(rect.bottom<0||rect.top>innerHeight)continue;
+ const p=Math.min(1,Math.max(0,(innerHeight-rect.top)/(innerHeight+rect.height)));
+ const phase=clock*.00023+i*1.8,s=p-.5;
+ const pan=(Math.sin(phase)*1.65+(ax-.5)*3.1)*amp;
+ const lift=s*13+(ay-.5)*2*amp+Math.cos(phase)*.85;
+ const zoom=1.17+.03*Math.cos(phase*.82)+.07*Math.abs(s);
+ const tilt=(ax-.5)*3.4*amp+Math.sin(phase)*.6;
+ pic.style.transform='translate3d('+pan+'%,'+lift+'%,0) rotateY('+tilt+'deg) rotateX('+((.5-ay)*2*amp+s*2)+'deg) scale('+zoom+')';
+ pic.style.opacity=String(.58+.32*Math.sin(Math.PI*p));
+ }
+}
 function render(all=false){
  if(!all&&document.querySelector('#review[open]'))return;
- const light=$('#approach').getBoundingClientRect();
+ movePhotos();const light=$('#approach').getBoundingClientRect();
  if(all||light.top>0||light.bottom<innerHeight)starfield(clock);
  for(const section of chapters){
  const r=section.getBoundingClientRect();
